@@ -6,7 +6,7 @@
 ## Expense
 * id pkey
 * category varchar
-* name? Int (fkey)
+* name? varchar
 * value Int
-* user Int fkey
+* user varchar fkey
 * createdAt Time
